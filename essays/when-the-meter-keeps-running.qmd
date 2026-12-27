@@ -16,7 +16,7 @@
   ],
   "application_receipt": {
     "summary": "The edition section introduces the preserved PDF, while AI and checks sections disclose limits.",
-    "body_sha256": "d164b17a8faf2092e67b06e2f84c80bc2877a1cd401bc3993b93fe339a153b4d",
+    "body_sha256": "1c4fcb83591a95bc1baa663b3e8e0b544d6235d73c3488502c3a54f566e1bf98",
     "bindings": [
       {
         "claim_id": "edition",
@@ -48,4 +48,4 @@ The site checks structure, source references and file integrity. Those checks do
 
 ## Corrections stay visible {#corrections}
 
-The intended public workflow keeps corrected editions in Git history, explains each substantive change and invites reader evidence through Discussions. Those remote features are not enabled in this local staging copy. No reader should mistake a polished PDF or passing build for a final verdict.
+The public repository preserves editions and invites [reader evidence and corrections](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions). Accepted changes receive an explanation in the correction history. No reader should mistake a polished PDF or passing build for a final verdict.

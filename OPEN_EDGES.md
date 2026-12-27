@@ -4,7 +4,7 @@ Living essays, not monuments. Structure and reachable links do not establish tru
 
 ## What is established here
 
-This publication keeps source descriptions, claim interpretations and application records distinct. Corrections should explain what changed and why. Git history becomes public only after the owner approves publication.
+This publication keeps source descriptions, claim interpretations and application records distinct. Corrections should explain what changed and why. Publication is owner-approved. The public repository preserves revisions.
 
 ## What remains open
 
@@ -14,4 +14,4 @@ The owner-approved When the Meter Keeps Running PDF is included with its existin
 
 Paywalls, bot blocks, rate limits and timeouts are access warnings. They are not confirmed dead links. Missing link-check output is a failed check. HTTP success does not establish that the page supports the claim.
 
-Reader corrections will use GitHub Discussions after that feature is enabled. Until then this local edition has no active feedback inbox.
+[Reader corrections and questions](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions) are open. Cite the essay edition, section and supporting evidence. A submitted correction is not automatically accepted.

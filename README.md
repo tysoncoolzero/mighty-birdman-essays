@@ -14,8 +14,14 @@ Newsroom story -> source node / synthesis line / application receipt -> structur
 
 Private drafts remain outside this repository. Add only reviewed public content. See newsroom/INTAKE.md. Keep approved figures beside essays under assets; relative image links are portable. Do not embed a remote tracker.
 
-## Remote setup pending
+## Publication and corrections
 
-No remote URL is configured. Deployment requires owner approval, repository creation, a first push, Pages configured for GitHub Actions, and Discussions enabled. Then enable the PUBLISH_ENABLED repository variable and use manual workflow dispatch. Public commits must use an owner-selected public or no-reply identity. The local clone contains no commit yet.
+Website: https://tysoncoolzero.github.io/mighty-birdman-essays/
 
-Automated privacy checks are heuristic, not proof of absence. Review the exact Git diff and rendered site before the first push. Do not paste credentials into any file.
+Repository and revision history: https://github.com/tysoncoolzero/mighty-birdman-essays
+
+Reader corrections: https://github.com/tysoncoolzero/mighty-birdman-essays/discussions
+
+Pages uses the checked Actions workflow. Publication is a manual dispatch with publish selected and PUBLISH_ENABLED set to true. Ordinary commits run checks without automatically deploying. No LLM API calls are made by this workflow. Hosted assistant editing can still consume allowance.
+
+Automated privacy checks are heuristic, not proof of absence. Review the exact changes and rendered site before publication. Never paste credentials into a file.

@@ -16,7 +16,7 @@
   ],
   "application_receipt": {
     "summary": "The promise section states the first-party policy.",
-    "body_sha256": "3aa7e7c4ccb12b74cb76b3bc1969ae1b57f712b5e52a5f94246cf162f4b9bf06",
+    "body_sha256": "864b30f790981604a35c80c411b0a7d19c64c837f5ebd1973c3855d0ff02b680",
     "bindings": [
       {
         "claim_id": "policy",
@@ -40,4 +40,4 @@ The source wheel shows where an investigation might look. An excerpt is not a fu
 
 ## How to correct us {#corrections}
 
-When public Discussions are enabled, cite the essay edition, section and evidence that changes the claim. Corrections will receive a dated explanation and a visible Git change. This local staging edition has not been published.
+[Submit a correction](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions) with the essay edition, section and evidence that changes the claim. Accepted substantive corrections receive a dated explanation and a visible Git change. Unresolved disagreements remain identified.
