@@ -1,0 +1,29 @@
+{
+  "source": "when-the-meter-keeps-running.pdf",
+  "source_sha256": "9ba71dc46d4b99c21caf4acda4bca8afb4ca87e8a621b7eb25cecfe8de85c9c5",
+  "source_pages": [
+    1,
+    2,
+    3
+  ],
+  "provenance": "Transcribed from the published essay; not freshly collected telemetry.",
+  "window": "2026-12-27 08:00:00Z inclusive to 17:39:00Z exclusive",
+  "input_tokens": {
+    "total": 734948882,
+    "cached": 723998642,
+    "fresh": 10950240
+  },
+  "responses": 3857,
+  "weekly_allowance_used_percent": {
+    "before": 16,
+    "after": 60
+  },
+  "credit_balance": {
+    "before": "273.3459765",
+    "after": "273.3459765"
+  },
+  "limits": [
+    "No conversion to dollars or per-thread allowance attribution.",
+    "No causal conclusion about intent or avoidable work."
+  ]
+}

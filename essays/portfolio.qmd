@@ -1,0 +1,55 @@
+---
+{
+  "title": "Mighty Birdman: Selected Work",
+  "source_nodes": [
+    "publication-charter"
+  ],
+  "synthesis_claims": [
+    {
+      "id": "purpose",
+      "text": "Mighty Birdman: Selected Work",
+      "status": "proposed",
+      "cites": [
+        "publication-charter"
+      ]
+    }
+  ],
+  "application_receipt": {
+    "summary": "The purpose section states the page scope; linked sections carry its explanation.",
+    "body_sha256": "b244e4f5965b40a16679856c755864a80950c83abfe4ba6dd6121f5b9275d8a3",
+    "bindings": [
+      {
+        "claim_id": "purpose",
+        "location": "purpose",
+        "verdict": "applied"
+      }
+    ]
+  },
+  "public_ready": true
+}
+---
+# Ideas made visible
+
+## A portfolio in progress {#purpose}
+
+Mighty Birdman brings together independent writing, research and practical experiments in human-AI collaboration. New Path is the continuing project behind that work: learning how knowledge can remain useful, inspectable and recoverable as people move between tools.
+
+This is an early selection. Each piece links to something a visitor can actually read or inspect. Future work will join it as it becomes ready to share.
+
+## Featured investigation
+
+[When the Meter Keeps Running](when-the-meter-keeps-running.html) explores token amplification, continuity failures and the work of recovering context. The illustrated essay brings technical measurements into a broader inquiry about cost, control and the experience of using AI systems.
+
+Contribution: the owner supplied the questions, experience, materials and editorial direction; AI assisted with research, analysis, writing and publication. [Read the illustrated PDF](assets/when-the-meter-keeps-running.pdf) or [follow the analysis example](evidence-notebook.html).
+
+## A working publication
+
+This website is also a small piece of the portfolio. Its files, structural checks and revision history are public. It connects essays to source descriptions, makes open questions visible and gives readers a place to suggest corrections.
+
+[Inspect the publication](https://github.com/tysoncoolzero/mighty-birdman-essays) or [offer a correction or collaboration idea](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions). A successful build establishes that particular checks passed; it does not certify every argument on the site.
+
+## New Path, still developing
+
+The broader aim is to connect education, inquiry, writing and software into a workshop that preserves useful work across changing tools. The website is one working part of that direction. This page does not claim that every proposed capability is deployed or independently evaluated.
+
+An article is a bridge: it makes a question, an analysis and a practical lesson understandable to someone outside the workshop. [Read our philosophy](philosophy.html).

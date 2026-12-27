@@ -1,0 +1,61 @@
+---
+{
+  "title": "Why We Make This Work",
+  "source_nodes": [
+    "publication-charter"
+  ],
+  "synthesis_claims": [
+    {
+      "id": "purpose",
+      "text": "Why We Make This Work",
+      "status": "proposed",
+      "cites": [
+        "publication-charter"
+      ]
+    }
+  ],
+  "application_receipt": {
+    "summary": "The purpose section states the page scope; linked sections carry its explanation.",
+    "body_sha256": "227178b193cd9835421d15cd9ed80292b8b7d8fd0fbc4b0c57c1cd4d2506abff",
+    "bindings": [
+      {
+        "claim_id": "purpose",
+        "location": "purpose",
+        "verdict": "applied"
+      }
+    ]
+  },
+  "public_ready": true
+}
+---
+# Inquiry that stays open
+
+## Our starting point {#purpose}
+
+Knowledge should help people act, learn and create with more understanding and control. A system is useful when it preserves the person's purpose, makes its work inspectable and lets them carry that work forward.
+
+These are the editorial commitments of a developing project. They guide what we ask and build; their value has to be demonstrated in practice.
+
+## The article is a bridge
+
+An experience can begin with frustration or curiosity. Research gives it context. Analysis makes relationships inspectable. Writing gives another person a way into the question. Software can then preserve or apply something learned, and the result can challenge the original idea.
+
+We want this movement to remain visible. A compelling story should help a reader understand the evidence, including evidence that complicates our preferred explanation.
+
+## Philosophy meets measurement
+
+Questions about ownership, power and human effort shape what we choose to measure. Measurements constrain what we can conclude. A count can establish scale without establishing motive; a pattern can justify investigation without settling its cause.
+
+When the evidence supports a strong conclusion, we should state it clearly. When a connection remains a hypothesis, we should explain what would distinguish it from another explanation. [See the analysis example](evidence-notebook.html).
+
+## Human direction, disclosed AI assistance
+
+The owner sets the direction and makes publication decisions. AI can help locate material, compare arguments, calculate, draft and build. That assistance is disclosed, and its outputs remain open to review. Agreement between AI outputs is not independent corroboration.
+
+Education has its own value within this work. Learning and independent inquiry can continue without being converted into a production assignment for every article.
+
+## Correction is part of the work
+
+A correction should change the affected explanation, figure or application. We preserve earlier editions and explain substantive changes. Questions, disagreement and unfinished investigations belong in the record too.
+
+[Read the editorial policy](editorial-policy.html), [inspect open questions](open-edges.html), or [send evidence](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions).

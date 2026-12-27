@@ -1,0 +1,57 @@
+---
+{
+  "title": "From Figures to an Argument",
+  "source_nodes": [
+    "meter-essay"
+  ],
+  "synthesis_claims": [
+    {
+      "id": "purpose",
+      "text": "From Figures to an Argument",
+      "status": "reported",
+      "cites": [
+        "meter-essay"
+      ]
+    }
+  ],
+  "application_receipt": {
+    "summary": "The purpose section states the page scope; linked sections carry its explanation.",
+    "body_sha256": "037d39f0e14bbfae664379971e061d1520492dd722aadb20819af0ff2f553793",
+    "bindings": [
+      {
+        "claim_id": "purpose",
+        "location": "purpose",
+        "verdict": "applied"
+      }
+    ]
+  },
+  "public_ready": true
+}
+---
+# From figures to an argument
+
+## One example, with its boundaries {#purpose}
+
+The published essay When the Meter Keeps Running reports a frozen December 27, 2026 observation window. The figures below are transcribed from its opening pages, not a new collection from account records. The accompanying calculation checks their arithmetic; it does not independently reproduce the original audit.
+
+[Read the source essay](assets/when-the-meter-keeps-running.pdf). Pages 1 through 3 describe the window, exclusions and units. [Inspect the small data file](assets/meter-example.json) and [calculation code](https://github.com/tysoncoolzero/mighty-birdman-essays/blob/main/scripts/build_analysis.py).
+
+## Repeated processing and a moving allowance
+
+![Two separately labeled charts: input tokens are 98.51 percent cached and 1.49 percent fresh; weekly allowance used rises from 16 percent to 60 percent, a 44 percentage-point change.](assets/meter-example.svg)
+
+The essay reports 734,948,882 input tokens: 723,998,642 cached and 10,950,240 fresh. Cached input is part of the total, not an extra amount to add. The reported 3,857 responses are a workload count, not a count of useful or accepted outcomes.
+
+The allowance endpoints are 16 percent and 60 percent used. Their difference is 44 percentage points, not a 44 percent relative increase. The essay reports the same credit balance at both endpoints. These quantities describe different aspects of the account; this graphic does not convert them into a dollar charge.
+
+## What the example changes
+
+The figures support a focused question: how can extensive cache reuse coexist with large cumulative processing and substantial allowance movement? Answering it requires separating context carried into each response, the number of responses and the provider's allowance rules.
+
+This example does not allocate the account-wide change to one thread, identify which responses were avoidable, establish deliberate waste or demonstrate a saving from a proposed fix. Those questions need further evidence rather than a stronger adjective.
+
+## A repeatable editorial practice
+
+For future articles, retain the source edition and scope, define each unit and denominator, preserve the calculation, explain the chart in words and distinguish the finding from the interpretation. Record alternative explanations and what would change the conclusion.
+
+A reproducible calculation makes one part of an argument inspectable. It does not make the whole argument infallible. [Suggest a correction](https://github.com/tysoncoolzero/mighty-birdman-essays/discussions) with the relevant passage, source and proposed change.
