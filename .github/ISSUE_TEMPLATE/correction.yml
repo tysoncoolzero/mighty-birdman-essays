@@ -1,0 +1,32 @@
+name: Evidence or correction
+description: Identify an affected passage, figure or source and propose a supported correction.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Do not submit credentials, private correspondence or personal records."
+  - type: input
+    id: edition
+    attributes:
+      label: Article URL and edition
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: Affected passage or figure
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction and why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting source and access extent
+      description: "Link the exact source and say whether you read the full text, an excerpt or a preview."
+    validations:
+      required: true

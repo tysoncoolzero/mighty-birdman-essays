@@ -28,6 +28,7 @@ jobs:
       - run: python3 scripts/privacy_sweep.py
       - run: python3 scripts/check_links.py
       - run: python3 scripts/build.py
+      - run: python3 scripts/check_design.py
       - run: python3 scripts/privacy_sweep.py
   publish:
     needs: verify
@@ -46,6 +47,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 scripts/build.py
+      - run: python3 scripts/check_design.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
