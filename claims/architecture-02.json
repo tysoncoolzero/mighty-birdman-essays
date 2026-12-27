@@ -1,0 +1,21 @@
+{
+  "id": "architecture-02",
+  "origin_author": "Simon Willison",
+  "origin_id": "simon-willison",
+  "url": "https://simonwillison.net/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Persistent knowledge",
+  "bridge": {
+    "spoke": "Local compute",
+    "purpose": "local runtimes"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

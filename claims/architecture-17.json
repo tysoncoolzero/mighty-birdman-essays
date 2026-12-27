@@ -1,0 +1,21 @@
+{
+  "id": "architecture-17",
+  "origin_author": "Leonardo de Moura",
+  "origin_id": "leonardo-de-moura",
+  "url": "https://leodemoura.github.io/about/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Applied mathematics",
+  "bridge": {
+    "spoke": "Study and interfaces",
+    "purpose": "solver math"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

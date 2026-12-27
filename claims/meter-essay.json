@@ -1,0 +1,18 @@
+{
+  "id": "meter-essay",
+  "origin_author": "Mighty Birdman, with AI assistance",
+  "origin_id": "mighty-birdman",
+  "url": "assets/when-the-meter-keeps-running.pdf",
+  "access": "primary",
+  "access_tier": 3,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Publication",
+  "spoke": "Audit and publishing",
+  "bridge": null,
+  "notes": "Publicly approved supplied essay, exact PDF edition retained. A first-party essay is not independent corroboration of its own underlying claims.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

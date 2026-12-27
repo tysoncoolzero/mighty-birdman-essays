@@ -1,0 +1,18 @@
+{
+  "id": "voice-30",
+  "origin_author": "Dan Luu",
+  "origin_id": "dan-luu",
+  "url": "https://danluu.com/ambitious/",
+  "access": "excerpt",
+  "access_tier": 2,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Verification",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

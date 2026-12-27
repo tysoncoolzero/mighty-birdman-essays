@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: _site
+  resources: [claims/, assets/, OPEN_EDGES.md, CHANGELOG.md]
+website:
+  title: "Mighty Birdman: Living Essays"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: essays/editorial-policy.qmd
+        text: Editorial policy
+      - href: OPEN_EDGES.md
+        text: Open edges
+format:
+  html:
+    theme: cosmo
+execute:
+  enabled: false

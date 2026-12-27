@@ -1,0 +1,43 @@
+---
+{
+  "title": "A publication that can change its mind",
+  "source_nodes": [
+    "publication-charter"
+  ],
+  "synthesis_claims": [
+    {
+      "id": "policy",
+      "text": "This article states our editorial policy, not a finding about an external system.",
+      "status": "synthesized",
+      "cites": [
+        "publication-charter"
+      ]
+    }
+  ],
+  "application_receipt": {
+    "summary": "The promise section states the first-party policy.",
+    "body_sha256": "3aa7e7c4ccb12b74cb76b3bc1969ae1b57f712b5e52a5f94246cf162f4b9bf06",
+    "bindings": [
+      {
+        "claim_id": "policy",
+        "location": "promise",
+        "verdict": "applied"
+      }
+    ]
+  },
+  "public_ready": true
+}
+---
+# A publication that can change its mind
+
+## Our promise {#promise}
+
+A beautiful page is a beginning, not a verdict. We keep the evidence, our interpretation and the record of a correction distinct. Readers should be able to see what changed without reconstructing the story from scattered copies.
+
+## What the map means {#map}
+
+The source wheel shows where an investigation might look. An excerpt is not a full reading, a profile is not an experiment, and a reachable link does not certify a claim. Open questions remain visible in our open-edges record.
+
+## How to correct us {#corrections}
+
+When public Discussions are enabled, cite the essay edition, section and evidence that changes the claim. Corrections will receive a dated explanation and a visible Git change. This local staging edition has not been published.

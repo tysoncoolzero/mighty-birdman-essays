@@ -1,0 +1,18 @@
+{
+  "id": "voice-25",
+  "origin_author": "Arvind Narayanan",
+  "origin_id": "arvind-narayanan",
+  "url": "https://www.normaltech.ai/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Verification",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

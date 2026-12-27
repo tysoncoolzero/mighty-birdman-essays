@@ -1,0 +1,18 @@
+{
+  "id": "voice-20",
+  "origin_author": "Corey Quinn",
+  "origin_id": "corey-quinn",
+  "url": "https://www.lastweekinaws.com/blog/an-aws-bill-analysis-changelogs-md/",
+  "access": "excerpt",
+  "access_tier": 2,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Ledger",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

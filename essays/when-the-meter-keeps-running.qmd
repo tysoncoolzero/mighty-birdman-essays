@@ -1,0 +1,51 @@
+---
+{
+  "title": "When the Meter Keeps Running",
+  "source_nodes": [
+    "meter-essay"
+  ],
+  "synthesis_claims": [
+    {
+      "id": "edition",
+      "text": "This page introduces the owner-approved supplied essay and its disclosed AI-assisted process.",
+      "status": "reported",
+      "cites": [
+        "meter-essay"
+      ]
+    }
+  ],
+  "application_receipt": {
+    "summary": "The edition section introduces the preserved PDF, while AI and checks sections disclose limits.",
+    "body_sha256": "d164b17a8faf2092e67b06e2f84c80bc2877a1cd401bc3993b93fe339a153b4d",
+    "bindings": [
+      {
+        "claim_id": "edition",
+        "location": "edition",
+        "verdict": "applied"
+      }
+    ]
+  },
+  "public_ready": true
+}
+---
+# When the Meter Keeps Running
+
+## The opening investigation {#edition}
+
+This AI-assisted investigative essay examines repeated context, allowance consumption and the burden of recovering work between systems. It connects a frozen local observation window with the practical experience of losing the thread. The supplied PDF preserves its existing graphics, tables, references and qualifications.
+
+## Read the illustrated edition {#read}
+
+[Open or download the complete illustrated PDF](assets/when-the-meter-keeps-running.pdf)
+
+## AI is part of the story {#ai}
+
+This is an AI-assisted news and essay publication. The owner supplies direction, experience, materials and publication decisions. AI assists with research, analysis, drafting, coding and checking. AI can make errors, misread sources or fail to carry a correction into the next step. We disclose that involvement rather than presenting the work as independent human reporting.
+
+## What checking means {#checks}
+
+The site checks structure, source references and file integrity. Those checks do not certify semantic truth. The original essay distinguishes measured observations from unresolved causes and external evidence. The source wheel shows access limits; a profile or excerpt is not silently promoted into full primary reading.
+
+## Corrections stay visible {#corrections}
+
+The intended public workflow keeps corrected editions in Git history, explains each substantive change and invites reader evidence through Discussions. Those remote features are not enabled in this local staging copy. No reader should mistake a polished PDF or passing build for a final verdict.

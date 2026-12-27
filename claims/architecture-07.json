@@ -1,0 +1,21 @@
+{
+  "id": "architecture-07",
+  "origin_author": "Georgi Gerganov",
+  "origin_id": "georgi-gerganov",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Local compute",
+  "bridge": {
+    "spoke": "Persistent knowledge",
+    "purpose": "runtime sovereignty"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

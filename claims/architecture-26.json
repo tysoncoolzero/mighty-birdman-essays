@@ -1,0 +1,21 @@
+{
+  "id": "architecture-26",
+  "origin_author": "Sidney Dekker",
+  "origin_id": "sidney-dekker",
+  "url": "https://sidneydekker.com/drift-into-failure",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Audit and publishing",
+  "bridge": {
+    "spoke": "Self-correcting software",
+    "purpose": "system drift"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

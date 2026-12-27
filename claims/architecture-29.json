@@ -1,0 +1,21 @@
+{
+  "id": "architecture-29",
+  "origin_author": "Meredith Whittaker",
+  "origin_id": "meredith-whittaker",
+  "url": "https://ainowinstitute.org/contributor/meredith-whittaker",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Audit and publishing",
+  "bridge": {
+    "spoke": "Persistent knowledge",
+    "purpose": "sovereignty"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

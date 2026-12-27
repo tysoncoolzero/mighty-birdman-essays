@@ -1,0 +1,21 @@
+{
+  "id": "architecture-27",
+  "origin_author": "Nancy Leveson",
+  "origin_id": "nancy-leveson",
+  "url": "https://direct.mit.edu/books/oa-monograph/2908/Engineering-a-Safer-WorldSystems-Thinking-Applied",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Audit and publishing",
+  "bridge": {
+    "spoke": "Self-correcting software",
+    "purpose": "control loops"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

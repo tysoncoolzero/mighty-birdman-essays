@@ -1,0 +1,18 @@
+{
+  "id": "voice-01",
+  "origin_author": "Simon Willison",
+  "origin_id": "simon-willison",
+  "url": "https://simonwillison.net/2026/Apr/22/claude-code-confusion/",
+  "access": "excerpt",
+  "access_tier": 2,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Instrumentation",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

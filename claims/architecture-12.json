@@ -1,0 +1,21 @@
+{
+  "id": "architecture-12",
+  "origin_author": "Karl Friston",
+  "origin_id": "karl-friston",
+  "url": "https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Self-correcting software",
+  "bridge": {
+    "spoke": "Study and interfaces",
+    "purpose": "Bayesian loops"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

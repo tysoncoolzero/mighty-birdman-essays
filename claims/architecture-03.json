@@ -1,0 +1,21 @@
+{
+  "id": "architecture-03",
+  "origin_author": "Geoffrey Litt",
+  "origin_id": "geoffrey-litt",
+  "url": "https://www.inkandswitch.com/essay/malleable-software/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Persistent knowledge",
+  "bridge": {
+    "spoke": "Study and interfaces",
+    "purpose": "browser UIs"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

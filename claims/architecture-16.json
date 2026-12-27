@@ -1,0 +1,21 @@
+{
+  "id": "architecture-16",
+  "origin_author": "Terence Tao",
+  "origin_id": "terence-tao",
+  "url": "https://terrytao.wordpress.com/tag/lean4/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Applied mathematics",
+  "bridge": {
+    "spoke": "Study and interfaces",
+    "purpose": "proof verification"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

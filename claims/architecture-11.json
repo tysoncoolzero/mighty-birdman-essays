@@ -1,0 +1,21 @@
+{
+  "id": "architecture-11",
+  "origin_author": "Michael Levin",
+  "origin_id": "michael-levin",
+  "url": "https://drmichaellevin.org/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Self-correcting software",
+  "bridge": {
+    "spoke": "Persistent knowledge",
+    "purpose": "pattern memory"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

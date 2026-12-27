@@ -1,0 +1,21 @@
+{
+  "id": "architecture-06",
+  "origin_author": "Awni Hannun",
+  "origin_id": "awni-hannun",
+  "url": "https://awnihannun.com/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Local compute",
+  "bridge": {
+    "spoke": "Applied mathematics",
+    "purpose": "quantization math"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

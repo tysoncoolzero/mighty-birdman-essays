@@ -1,0 +1,18 @@
+{
+  "id": "voice-03",
+  "origin_author": "Geoffrey Huntley",
+  "origin_id": "geoffrey-huntley",
+  "url": "https://ghuntley.com/ralph/",
+  "access": "excerpt",
+  "access_tier": 2,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Instrumentation",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

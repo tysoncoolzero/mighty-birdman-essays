@@ -1,0 +1,18 @@
+{
+  "id": "voice-26",
+  "origin_author": "Francois Chollet",
+  "origin_id": "francois-chollet",
+  "url": "https://fchollet.substack.com/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Investigative perspectives",
+  "spoke": "Verification",
+  "bridge": null,
+  "notes": "Access category retained from prior review. No claim of full primary reading or independent corroboration.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

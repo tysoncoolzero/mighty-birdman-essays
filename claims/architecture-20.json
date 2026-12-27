@@ -1,0 +1,21 @@
+{
+  "id": "architecture-20",
+  "origin_author": "Steven G. Johnson",
+  "origin_id": "steven-g-johnson",
+  "url": "https://math.mit.edu/~stevenj/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Applied mathematics",
+  "bridge": {
+    "spoke": "Local compute",
+    "purpose": "fast kernels"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

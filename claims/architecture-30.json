@@ -1,0 +1,21 @@
+{
+  "id": "architecture-30",
+  "origin_author": "Cory Doctorow",
+  "origin_id": "cory-doctorow",
+  "url": "https://pluralistic.net/tag/adversarial-interoperability/",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Audit and publishing",
+  "bridge": {
+    "spoke": "Persistent knowledge",
+    "purpose": "user agency"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

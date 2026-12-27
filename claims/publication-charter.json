@@ -1,0 +1,18 @@
+{
+  "id": "publication-charter",
+  "origin_author": "Mighty Birdman",
+  "origin_id": "mighty-birdman",
+  "url": "OPEN_EDGES.md",
+  "access": "primary",
+  "access_tier": 3,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Publication",
+  "spoke": "Audit and publishing",
+  "bridge": null,
+  "notes": "First-party editorial policy in this repository, not independent evidence about third parties.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

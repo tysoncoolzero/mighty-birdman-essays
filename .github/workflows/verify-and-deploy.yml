@@ -1,0 +1,54 @@
+name: Verify and Publish Living Essays
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Owner-approved publication
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: living-essays
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/test_gates.py
+      - run: python3 scripts/verify_essay.py --root .
+      - run: python3 scripts/privacy_sweep.py
+      - run: python3 scripts/check_links.py
+      - run: python3 scripts/build.py
+      - run: python3 scripts/privacy_sweep.py
+  publish:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && vars.PUBLISH_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment

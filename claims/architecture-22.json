@@ -1,0 +1,21 @@
+{
+  "id": "architecture-22",
+  "origin_author": "Michael Bowling",
+  "origin_id": "michael-bowling",
+  "url": "http://poker.srv.ualberta.ca/about",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Study and interfaces",
+  "bridge": {
+    "spoke": "Applied mathematics",
+    "purpose": "equilibrium bounds"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

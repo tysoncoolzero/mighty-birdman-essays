@@ -1,0 +1,18 @@
+{
+  "id": "architecture-14",
+  "origin_author": "Blaise Aguera y Arcas",
+  "origin_id": "blaise-aguera-y-arcas",
+  "url": "https://arxiv.org/abs/2406.19108",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Self-correcting software",
+  "bridge": null,
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}

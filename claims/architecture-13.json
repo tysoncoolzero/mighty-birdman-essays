@@ -1,0 +1,21 @@
+{
+  "id": "architecture-13",
+  "origin_author": "Dave Ackley",
+  "origin_id": "dave-ackley",
+  "url": "https://www.cs.unm.edu/~ackley/papers/ackley-aaai16-smpt.pdf",
+  "access": "hub",
+  "access_tier": 1,
+  "reliability": {
+    "source": "UNKNOWN",
+    "information": "UNKNOWN"
+  },
+  "wheel": "Architecture",
+  "spoke": "Self-correcting software",
+  "bridge": {
+    "spoke": "Audit and publishing",
+    "purpose": "fragility trade-offs"
+  },
+  "notes": "Directory-provided destination; primary work not independently read for this map. Access is conservatively unqualified. Bridge is an editorial association, not an implemented connection.",
+  "status": "available",
+  "independence": "NOT_ESTABLISHED"
+}
